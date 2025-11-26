@@ -1,0 +1,5 @@
+Complete the given text under ‘### Context’ by predicting the next token, and wrap it in
+‘\boxed{}’. Please reason step by step ...
+
+### Context
+{prefix}
